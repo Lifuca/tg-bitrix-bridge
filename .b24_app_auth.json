@@ -1,0 +1,14 @@
+{
+  "access_token": "c3dcf368007cf0cc005f7d0e00000001000007e41e89e1fce7618769468bbf844a774e",
+  "expires": "1760812227",
+  "expires_in": "3600",
+  "scope": "crm,imopenlines,imbot,user,im,imconnector,im.import,placement",
+  "domain": "lab-review.bitrix24.ru",
+  "server_endpoint": "https://oauth.bitrix24.tech/rest/",
+  "status": "L",
+  "client_endpoint": "https://lab-review.bitrix24.ru/rest/",
+  "member_id": "9e30f74be3887d9afba1908813c4a0d9",
+  "user_id": "1",
+  "refresh_token": "b35b1b69007cf0cc005f7d0e000000010000077260599e89265b939ddd1a767268d7c6",
+  "application_token": "be6db3e2b687dd22d1af707e3dd99997"
+}

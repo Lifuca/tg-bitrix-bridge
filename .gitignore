@@ -1,0 +1,7 @@
+# не заливаем чувствительные файлы
+.env
+bitrix_token.json
+__pycache__/
+*.log
+*.tmp
+*.bak
